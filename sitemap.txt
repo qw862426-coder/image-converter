@@ -208,6 +208,12 @@ https://picshifter.pages.dev/fr/contact/
 https://picshifter.pages.dev/de/contact/
 https://picshifter.pages.dev/articles/
 https://picshifter.pages.dev/ko/articles/
+https://picshifter.pages.dev/articles/jpg-png-webp-difference/
+https://picshifter.pages.dev/ko/articles/jpg-png-webp-difference/
+https://picshifter.pages.dev/articles/combine-photos-into-one-pdf/
+https://picshifter.pages.dev/ko/articles/combine-photos-into-one-pdf/
+https://picshifter.pages.dev/articles/remove-photo-background/
+https://picshifter.pages.dev/ko/articles/remove-photo-background/
 https://picshifter.pages.dev/articles/heic-photos-wont-open/
 https://picshifter.pages.dev/ko/articles/heic-photos-wont-open/
 https://picshifter.pages.dev/articles/reduce-photo-file-size/
