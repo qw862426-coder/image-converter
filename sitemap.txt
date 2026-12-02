@@ -208,6 +208,10 @@ https://picshifter.pages.dev/fr/contact/
 https://picshifter.pages.dev/de/contact/
 https://picshifter.pages.dev/articles/
 https://picshifter.pages.dev/ko/articles/
+https://picshifter.pages.dev/articles/scan-documents-with-phone/
+https://picshifter.pages.dev/ko/articles/scan-documents-with-phone/
+https://picshifter.pages.dev/articles/pdf-to-image/
+https://picshifter.pages.dev/ko/articles/pdf-to-image/
 https://picshifter.pages.dev/articles/jpg-png-webp-difference/
 https://picshifter.pages.dev/ko/articles/jpg-png-webp-difference/
 https://picshifter.pages.dev/articles/combine-photos-into-one-pdf/
