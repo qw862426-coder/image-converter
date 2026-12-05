@@ -208,6 +208,10 @@ https://picshifter.pages.dev/fr/contact/
 https://picshifter.pages.dev/de/contact/
 https://picshifter.pages.dev/articles/
 https://picshifter.pages.dev/ko/articles/
+https://picshifter.pages.dev/articles/make-a-favicon/
+https://picshifter.pages.dev/ko/articles/make-a-favicon/
+https://picshifter.pages.dev/articles/are-file-converters-safe/
+https://picshifter.pages.dev/ko/articles/are-file-converters-safe/
 https://picshifter.pages.dev/articles/scan-documents-with-phone/
 https://picshifter.pages.dev/ko/articles/scan-documents-with-phone/
 https://picshifter.pages.dev/articles/pdf-to-image/
